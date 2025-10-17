@@ -78,6 +78,19 @@ Expected solo test feedback:
 
 ---
 
+## Demo
+
+### Checkin Alias Info
+![Alias Demo](demo/IDDemo1.gif)
+
+### Setting an Alias
+![Alias Demo](demo/IDDemo2.gif)
+
+### Checking Alias After Setting One With Remaining Time
+![Alias Demo](demo/IDDemo3.gif)
+
+---
+
 ## Testing Notes
 
 - Keep the server running and the FiveM client connected.
