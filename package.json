@@ -1,0 +1,21 @@
+{
+  "name": "dynamic-identity",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "BryantBorland",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@citizenfx/client": "^2.0.20944-1",
+    "@citizenfx/server": "^2.0.20944-1",
+    "@types/node": "^24.7.2",
+    "typescript": "^5.9.3"
+  }
+}

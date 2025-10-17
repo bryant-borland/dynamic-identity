@@ -1,0 +1,13 @@
+# Node / TypeScript
+node_modules/
+dist/
+*.log
+*.tsbuildinfo
+
+# Maps / source maps (optional to keep for debugging)
+*.js.map
+*.d.ts
+*.d.ts.map
+
+# FiveM cache folders (if any copied here by mistake)
+cache/
